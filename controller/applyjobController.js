@@ -27,7 +27,7 @@ const postApplyjob = async (req, res) => {
       phone,
       experience,
       status: "Applied",
-      resume: req.file ? req.file.filename : "",
+      resume: req.file ? req.file.path : "",
     });
 
     res.status(201).json({
